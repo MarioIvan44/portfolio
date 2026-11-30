@@ -6,9 +6,9 @@ export default function Hero() {
         Mario Iván
       </h1>
       <p className="mt-4 max-w-xl text-lg text-ink-soft">
-        Estudiante de Bachillerato Técnico en Desarrollo de Software. Construyo
-        aplicaciones full-stack con React, Node.js y Java/Spring Boot, además
-        de apps móviles nativas en Kotlin para Android.
+        Graduado de Bachillerato Técnico en Desarrollo de Software. Construyo
+        aplicaciones full-stack con React, Node.js, Python/Django y Java/Spring
+        Boot, además de apps móviles para Android con Kotlin y React Native.
       </p>
       <div className="mt-8 flex gap-4">
         <a

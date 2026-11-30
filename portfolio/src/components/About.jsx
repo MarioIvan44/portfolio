@@ -3,10 +3,10 @@ export default function About() {
     <section id="about" className="mx-auto max-w-5xl px-6 py-20">
       <h2 className="font-display text-2xl font-bold">Sobre mí</h2>
       <p className="mt-4 max-w-2xl text-ink-soft">
-        Actualmente estudio desarrollo de software, enfocado en crear soluciones
-        funcionales de extremo a extremo. Me fascina encontrar el equilibrio
+        Soy graduado de Bachillerato Técnico en Desarrollo de Software y me
+        enfoco en crear soluciones funcionales de extremo a extremo. Me fascina encontrar el equilibrio
         perfecto entre construir interfaces intuitivas con React y Tailwind,
-        diseñar backends sólidos con Node.js, Java/Spring Boot o C#, y llevar
+        diseñar backends sólidos con Node.js, Python/Django, Java/Spring Boot o C#, y llevar
         esas ideas al móvil con aplicaciones nativas en Kotlin para Android.
       </p>
       <br />
