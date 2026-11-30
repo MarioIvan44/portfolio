@@ -1,5 +1,24 @@
 export const projects = [
   {
+    title: 'Gestión GG y LIMS',
+    description:
+      'Proyecto colaborativo en el que participé, incluido como parte de mi portafolio personal. Dos sistemas web empresariales con inicio de sesión único: Gestión GG, para el seguimiento de proyectos técnicos por etapas con plazos, alertas y app móvil con notificaciones push; y un LIMS para laboratorio de materiales, con recepción de muestras, calendario de ensayos, flujo de revisión y aprobación, e informes PDF bajo normas ASTM. Proyecto privado de la empresa; el código no es público.',
+    stack: [
+      'Python',
+      'Django',
+      'PostgreSQL',
+      'React',
+      'Vite',
+      'Tailwind CSS',
+      'Expo',
+      'Supabase',
+      'GitHub Actions',
+    ],
+    repo: '',
+    demo: '',
+    image: '',
+  },
+  {
     title: 'Élaris de Élite',
     description:
       'Proyecto colaborativo en el que participé, incluido como parte de mi portafolio personal. Tienda en línea de maquillaje premium con catálogo, autenticación, carrito persistente, checkout, pedidos, reseñas y panel de administración; el repositorio pertenece al equipo.',
