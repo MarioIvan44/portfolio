@@ -1,9 +1,9 @@
 const skills = [
   'React', 'JavaScript', 'Tailwind CSS', 'CSS', 'Bootstrap',
-  'Node.js', 'Express', 'Java', 'Spring Boot', 'C#', '.NET',
-  'MongoDB', 'SQL Server', 'Oracle', 'JWT',
+  'Node.js', 'Express', 'Python', 'Django', 'Java', 'Spring Boot', 'C#', '.NET',
+  'MongoDB', 'PostgreSQL', 'SQL Server', 'Oracle', 'JWT',
   'Kotlin', 'Android', 'Jetpack Compose', 'Retrofit', 'Google Maps SDK',
-  'Docker', 'Git / GitHub', 'Figma',
+  'Expo', 'Docker', 'Git / GitHub', 'GitHub Actions', 'Figma',
 ]
 
 export default function Skills() {
